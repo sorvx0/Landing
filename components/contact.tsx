@@ -43,13 +43,10 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold mb-2 dark:text-white">Email Us</h3>
-                    <p className="text-gray-600 dark:text-gray-300 mb-2">For general inquiries:</p>
-                    <Link href="mailto:info@sorvx.com" className="text-primary hover:underline">
-                      info@sorvx.com
-                    </Link>
+                    
                     <p className="text-gray-600 dark:text-gray-300 mt-2 mb-2">For support:</p>
                     <Link href="mailto:support@sorvx.com" className="text-primary hover:underline">
-                      support@sorvx.com
+                      Sagar@sorvx.com
                     </Link>
                   </div>
                 </div>
@@ -58,13 +55,13 @@ export default function Contact() {
                   <div className="bg-primary/10 p-3 rounded-full">
                     <Phone className="h-6 w-6 text-primary" />
                   </div>
-                  <div>
+                //*  <div>
                     <h3 className="text-lg font-semibold mb-2 dark:text-white">Call Us</h3>
                     <p className="text-gray-600 dark:text-gray-300 mb-2">Customer Service:</p>
                     <Link href="tel:+1-800-SORVX-AI" className="text-primary hover:underline">
                       +1-800-SORVX-AI
                     </Link>
-                  </div>
+                  </div>*//
                 </div>
               </div>
 
@@ -76,13 +73,13 @@ export default function Contact() {
                   <div>
                     <h3 className="text-lg font-semibold mb-2 dark:text-white">Visit Us</h3>
                     <p className="text-gray-600 dark:text-gray-300">
-                      Sorvx AI Headquarters
+                      Sorvx is located in
                       <br />
-                      123 Innovation Drive
+                      Lumbini 
                       <br />
-                      San Francisco, CA 94105
+                      kapilvastu 
                       <br />
-                      United States
+                      Nepal
                     </p>
                   </div>
                 </div>
@@ -90,11 +87,11 @@ export default function Contact() {
                 <div className="mt-6">
                   <h3 className="text-lg font-semibold mb-4 dark:text-white">Business Hours</h3>
                   <p className="text-gray-600 dark:text-gray-300">
-                    Monday - Friday: 9:00 AM - 6:00 PM PST
+                    Monday - Friday: 10:00 AM - 4:00 PM PST
                     <br />
-                    Saturday: 10:00 AM - 4:00 PM PST
+                    Saturday: Closed
                     <br />
-                    Sunday: Closed
+                    Welcome to Sorvx
                   </p>
                 </div>
               </div>
@@ -102,7 +99,7 @@ export default function Contact() {
 
             <div className="mt-10 text-center">
               <Button asChild size="lg">
-                <Link href="mailto:info@sorvx.com">Email Us Now</Link>
+                <Link href="mailto:sagar@sorvx.com">Email Us Now</Link>
               </Button>
             </div>
           </div>
