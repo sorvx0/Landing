@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
@@ -44,21 +44,8 @@ export default function Contact() {
                   <div>
                     <h3 className="text-lg font-semibold mb-2 dark:text-white">Email Us</h3>
                     <p className="text-gray-600 dark:text-gray-300 mt-2 mb-2">For support:</p>
-                    <Link href="mailto:support@sorvx.com" className="text-primary hover:underline">
-                      support@sorvx.com
-                    </Link>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <Phone className="h-6 w-6 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold mb-2 dark:text-white">Call Us</h3>
-                    <p className="text-gray-600 dark:text-gray-300 mb-2">Customer Service:</p>
-                    <Link href="tel:+1-800-SORVX-AI" className="text-primary hover:underline">
-                      +1-800-SORVX-AI
+                    <Link href="mailto:sagar@sorvx.com" className="text-primary hover:underline">
+                      sagar@sorvx.com
                     </Link>
                   </div>
                 </div>
