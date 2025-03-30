@@ -72,11 +72,11 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-4 dark:text-white">Our Story</h3>
               <p className="text-gray-600 dark:text-gray-300">
                 Founded by Sagar Bhusal, Sorvx began with a vision to make advanced AI technology accessible to
-                businesses of all sizes. Our flagship product, Sorvx AI Chat, represents years of innovation in natural
+                businesses of all sizes. Our flagship product, Sorvx AI Chat Powered by Sorvx-S2-70B Core model, represents years of innovation in natural
                 language processing and machine learning.
               </p>
               <p className="text-gray-600 dark:text-gray-300">
-                Today, Sorvx is trusted by businesses worldwide to deliver intelligent solutions that drive growth and
+                Today, Sorvx is just building it's legacy. 
                 enhance productivity.
               </p>
             </motion.div>
