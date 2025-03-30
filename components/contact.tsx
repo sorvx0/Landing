@@ -50,21 +50,20 @@ export default function Contact() {
                     </Link>
                   </div>
                 </div>
-/*
-                <div className="flex items-start space-x-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <Phone className="h-6 w-6 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold mb-2 dark:text-white">Call Us</h3>
-                    <p className="text-gray-600 dark:text-gray-300 mb-2">Customer Service:</p>
-                    <Link href="tel:+1-800-SORVX-AI" className="text-primary hover:underline">
-                      +1-800-SORVX-AI
-                    </Link>
-                  </div>
-                </div>
-              </div>*/
 
+              //  <div className="flex items-start space-x-4">
+                 // <div className="bg-primary/10 p-3 rounded-full">
+                //  <Phone className="h-6 w-6 text-primary" />
+                  </div>
+             //     <div>
+               //     <h3 className="text-lg font-semibold mb-2 dark:text-white">Call Us</h3>
+            //        <p className="text-gray-600 dark:text-gray-300 mb-2">Customer Service:</p>
+               //     <Link href="tel///////+1-800-SORVX-AI" //className="text-primary hover:underline">
+                  //    +1-800-SORVX-AI
+                  //  </Link>
+           //     </div>
+              //  </div>
+       //       </div>*
               <div className="space-y-8">
                 <div className="flex items-start space-x-4">
                   <div className="bg-primary/10 p-3 rounded-full">
