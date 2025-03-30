@@ -50,7 +50,7 @@ export default function Contact() {
                     </Link>
                   </div>
                 </div>
-//*
+/*
                 <div className="flex items-start space-x-4">
                   <div className="bg-primary/10 p-3 rounded-full">
                     <Phone className="h-6 w-6 text-primary" />
@@ -63,7 +63,7 @@ export default function Contact() {
                     </Link>
                   </div>
                 </div>
-              </div>*//
+              </div>*/
 
               <div className="space-y-8">
                 <div className="flex items-start space-x-4">
