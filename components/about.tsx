@@ -77,7 +77,7 @@ export default function About() {
               </p>
               <p className="text-gray-600 dark:text-gray-300">
                 Today, Sorvx is just building it's legacy. 
-                enhance productivity.
+             
               </p>
             </motion.div>
           </div>
