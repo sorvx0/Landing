@@ -44,7 +44,7 @@ export default function About() {
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm p-8 rounded-xl shadow-lg max-w-xs text-center">
                     <div className="h-24 w-24 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 mx-auto mb-4 flex items-center justify-center">
-                      <span className="text-white text-3xl font-bold">SB</span>
+                      <img src="https://iili.io/3AhZvVe.jpg" alt="Founder Avatar" className="h-full w-full rounded-full" />
                     </div>
                     <h3 className="text-xl font-bold mb-2 dark:text-white">Sagar Bhusal</h3>
                     <p className="text-gray-600 dark:text-gray-300 mb-4">Founder & CEO</p>
@@ -86,4 +86,3 @@ export default function About() {
     </section>
   )
 }
-
