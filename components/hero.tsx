@@ -17,7 +17,7 @@ export default function Hero() {
             className="lg:w-1/2 lg:pr-12 mb-10 lg:mb-0"
           >
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 dark:text-white">
-              Revolutionize Your Business with <span className="gradient-text">Sorvx AI</span>
+              Revolutionize Your work with <span className="gradient-text">Sorvx AI</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8">
               Experience the power of advanced artificial intelligence with our flagship product, Sorvx AI Chat.
