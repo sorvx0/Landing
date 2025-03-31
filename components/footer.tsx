@@ -34,17 +34,8 @@ export default function Footer() {
           <p className="text-gray-400 text-sm mb-4 md:mb-0">
             &copy; {new Date().getFullYear()} Sorvx AI. All rights reserved.
           </p>
-          <div className="flex space-x-6">
-            <Link href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
-              Privacy Policy
-            </Link>
-            <Link href="#" className="text-gray-400 hover:text-white transition-colors text-sm">
-              Terms of Service
-            </Link>
-          </div>
         </div>
       </div>
     </footer>
   )
 }
-
