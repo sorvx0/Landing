@@ -12,7 +12,7 @@ export default function Footer() {
             <span className="text-2xl font-bold">Sorvx </span>
           </div>
           <p className="text-gray-400 mb-6 text-center max-w-md">
-            Revolutionizing businesses with cutting-edge AI solutions.
+            Revolutionizing Nepal with cutting-edge AI technology.
           </p>
           <div className="flex space-x-6 mb-6">
             <Link href="#" className="text-gray-400 hover:text-white transition-colors">
