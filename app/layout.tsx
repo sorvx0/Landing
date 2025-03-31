@@ -7,13 +7,13 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Sorvx AI - Intelligent Solutions for Modern Businesses",
+  title: "Sorvx",
   description:
-    "Sorvx AI offers cutting-edge AI solutions for businesses, featuring our flagship product Sorvx AI Chat.",
+    "Sorvx offers cutting-edge AI solutions for enthusiasts, featuring our flagship product Sorvx AI Chat.",
   icons: {
     icon: "/images/logo.png",
   },
-    generator: 'v0.dev'
+    generator: 'sagarb.com'
 }
 
 export default function RootLayout({
