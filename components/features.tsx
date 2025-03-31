@@ -7,7 +7,7 @@ const features = [
   {
     icon: <Brain className="h-10 w-10 text-primary" />,
     title: "Advanced AI",
-    description: "Powered by state-of-the-art machine learning models for human-like understanding and responses.",
+    description: "Powered by state-of-the-art Sorvx-S2-70B model for human-like understanding and responses.",
   },
   {
     icon: <Zap className="h-10 w-10 text-primary" />,
@@ -31,7 +31,7 @@ const features = [
   },
   {
     icon: <Code className="h-10 w-10 text-primary" />,
-    title: "API Integration",
+    title: "API Integration {coming soon}",
     description: "Seamlessly integrate Sorvx AI into your existing applications with our robust API.",
   },
 ]
