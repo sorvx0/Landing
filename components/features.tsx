@@ -71,7 +71,7 @@ export default function Features() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto"
           >
-            Discover what makes Sorvx AI the leading choice for businesses seeking intelligent solutions
+            Discover what makes Sorvx the best choice for coders seeking best AI model in nepal. 
           </motion.p>
         </div>
 
