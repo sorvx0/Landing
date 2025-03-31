@@ -69,17 +69,6 @@ export default function Contact() {
                     </p>
                   </div>
                 </div>
-
-                <div className="mt-6">
-                  <h3 className="text-lg font-semibold mb-4 dark:text-white">Business Hours</h3>
-                  <p className="text-gray-600 dark:text-gray-300">
-                    Monday - Friday: 10:00 AM - 4:00 PM PST
-                    <br />
-                    Saturday: Closed
-                    <br />
-                    Welcome to Sorvx
-                  </p>
-                </div>
               </div>
             </div>
 
