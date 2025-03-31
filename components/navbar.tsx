@@ -80,7 +80,7 @@ export default function Navbar() {
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
               <Image src="/images/logo.png" alt="Sorvx AI Logo" width={40} height={40} className="mr-2" />
-              <span className="text-xl font-bold text-gray-900 dark:text-purple">Sorvx</span>
+              <span className="text-xl font-bold text-gray-900 text-purple">Sorvx</span>
             </Link>
           </div>
 
