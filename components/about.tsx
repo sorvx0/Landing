@@ -29,7 +29,7 @@ export default function About() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-xl text-gray-600 dark:text-gray-300"
             >
-              Pioneering the future of AI technology
+               The future of Nepal's AI technology is Here.
             </motion.p>
           </div>
 
