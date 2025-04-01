@@ -68,7 +68,7 @@ export default function ChatDemo() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto"
           >
-            Intelligent conversations powered by advanced AI
+            Intelligent conversations powered by Sorvx-S2-70B Core model.
           </motion.p>
         </div>
 
