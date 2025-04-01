@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-center mb-8">
           <div className="flex items-center mb-6">
             <Image src="/images/logo.png" alt="Sorvx AI Logo" width={50} height={50} className="mr-3" />
-            <span className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-green-500">Sorvx</span>
+            <span className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Sorvx</span>
           </div>
           <p className="text-gray-400 mb-6 text-center max-w-md">
             Revolutionizing Nepal with cutting-edge AI technology.
