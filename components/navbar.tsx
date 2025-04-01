@@ -1,114 +1,194 @@
 "use client"
 
+import type React from "react"
+
+import { useState, useEffect } from "react"
+import Link from "next/link"
+import Image from "next/image"
+import { Button } from "@/components/ui/button"
+import { Menu, X, Moon, Sun } from "lucide-react"
 import { motion } from "framer-motion"
-import { Brain, Zap, Shield, BarChart, MessageSquare, Code, Cpu, Cloud, TrendingUp } from "lucide-react"
+import { useTheme } from "next-themes"
 
-const features = [
-  {
-    icon: <Brain className="h-10 w-10 text-primary" />,
-    title: "Advanced AI",
-    description: "Powered by state-of-the-art Sorvx-S2-70B model for human-like understanding and responses.",
-  },
-  {
-    icon: <Zap className="h-10 w-10 text-primary" />,
-    title: "Lightning Fast",
-    description: "Get instant responses with our optimized infrastructure designed for speed and efficiency.",
-  },
-  {
-    icon: <Shield className="h-10 w-10 text-primary" />,
-    title: "Secure & Private",
-    description: "Enterprise-grade security with end-to-end encryption to keep your data safe and confidential.",
-  },
-  {
-    icon: <BarChart className="h-10 w-10 text-primary" />,
-    title: "Data Analytics",
-    description: "Transform raw data into actionable insights with powerful analytical capabilities.",
-  },
-  {
-    icon: <MessageSquare className="h-10 w-10 text-primary" />,
-    title: "Natural Conversations",
-    description: "Engage in fluid, context-aware conversations that feel natural and intuitive.",
-  },
-  {
-    icon: <Code className="h-10 w-10 text-primary" />,
-    title: "API Integration {coming soon}",
-    description: "Seamlessly integrate Sorvx AI into your existing applications with our robust API.",
-  },
-  {
-    icon: <Cpu className="h-10 w-10 text-primary" />,
-    title: "High Performance",
-    description: "Experience unparalleled performance with cutting-edge AI processing capabilities.",
-  },
-  {
-    icon: <Cloud className="h-10 w-10 text-primary" />,
-    title: "Cloud Compatibility",
-    description: "Easily deploy and scale your AI solutions with full cloud compatibility.",
-  },
-  {
-    icon: <TrendingUp className="h-10 w-10 text-primary" />,
-    title: "Continuous Improvement",
-    description: "Benefit from continuous updates and improvements to keep your AI solution state-of-the-art.",
-  },
-]
+export default function Navbar() {
+  const [isScrolled, setIsScrolled] = useState(false)
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const { resolvedTheme, setTheme } = useTheme()
+  const [mounted, setMounted] = useState(false)
 
-const container = {
-  hidden: { opacity: 0 },
-  show: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.3,
-    },
-  },
-}
+  useEffect(() => {
+    setMounted(true)
 
-const item = {
-  hidden: { opacity: 0, y: 20 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
-}
+    const handleScroll = () => {
+      if (window.scrollY > 10) {
+        setIsScrolled(true)
+      } else {
+        setIsScrolled(false)
+      }
+    }
 
-export default function Features() {
+    window.addEventListener("scroll", handleScroll)
+    return () => {
+      window.removeEventListener("scroll", handleScroll)
+    }
+  }, [])
+
+  const toggleTheme = () => {
+    setTheme(resolvedTheme === "dark" ? "light" : "dark")
+  }
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
+    e.preventDefault()
+
+    // Close mobile menu if open
+    if (isMobileMenuOpen) {
+      setIsMobileMenuOpen(false)
+    }
+
+    const section = document.getElementById(sectionId)
+    if (section) {
+      // Get header height to offset scroll position
+      const header = document.querySelector("header")
+      const headerHeight = header ? header.getBoundingClientRect().height : 0
+
+      // Calculate position
+      const elementPosition = section.getBoundingClientRect().top
+      const offsetPosition = elementPosition + window.scrollY - headerHeight - 20
+
+      // Scroll to section
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth",
+      })
+
+      // Update URL without page reload
+      window.history.pushState(null, "", `#${sectionId}`)
+    }
+  }
+
   return (
-    <section id="features" className="section-padding bg-secondary dark:bg-gray-800 pt-24">
+    <motion.header
+      initial={{ y: -100 }}
+      animate={{ y: 0 }}
+      transition={{ duration: 0.5 }}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled ? "bg-white/90 backdrop-blur-md shadow-md dark:bg-gray-900/90" : "bg-transparent"
+      }`}
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <motion.h2
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5 }}
-            className="text-3xl md:text-4xl font-bold mb-4 dark:text-white"
-          >
-            Powerful Features
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto"
-          >
-            Discover what makes Sorvx the best choice for coders seeking best AI model in Nepal.
-          </motion.p>
-        </div>
+        <div className="flex items-center justify-between h-16 md:h-20">
+          <div className="flex items-center">
+            <Link href="/" className="flex items-center">
+              <Image src="/images/logo.png" alt="Sorvx AI Logo" width={40} height={40} className="mr-2" />
+              <span className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Sorvx</span>
+            </Link>
+          </div>
 
-        <motion.div
-          variants={container}
-          initial="hidden"
-          animate="show"
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-        >
-          {features.map((feature, index) => (
-            <motion.div
-              key={index}
-              variants={item}
-              className="bg-white dark:bg-gray-900 rounded-xl shadow-md hover:shadow-lg transition-shadow p-6 border border-gray-100 dark:border-gray-800 feature-card"
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center space-x-8">
+            <a
+              href="#features"
+              onClick={(e) => handleNavClick(e, "features")}
+              className="text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
             >
-              <div className="mb-4">{feature.icon}</div>
-              <h3 className="text-xl font-semibold mb-2 dark:text-white">{feature.title}</h3>
-              <p className="text-gray-600 dark:text-gray-300">{feature.description}</p>
-            </motion.div>
-          ))}
-        </motion.div>
+              Features
+            </a>
+            <a
+              href="#demo"
+              onClick={(e) => handleNavClick(e, "demo")}
+              className="text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              Demo
+            </a>
+            <a
+              href="#about"
+              onClick={(e) => handleNavClick(e, "about")}
+              className="text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              About
+            </a>
+            <a
+              href="#contact"
+              onClick={(e) => handleNavClick(e, "contact")}
+              className="text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              Contact
+            </a>
+            {mounted && (
+              <Button variant="ghost" size="icon" onClick={toggleTheme} className="mr-2">
+                {resolvedTheme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+                <span className="sr-only">Toggle theme</span>
+              </Button>
+            )}
+            <Button asChild>
+              <Link href="https://chat.sorvx.com">Try Sorvx AI</Link>
+            </Button>
+          </nav>
+
+          {/* Mobile Menu Button */}
+          <div className="md:hidden flex items-center">
+            {mounted && (
+              <Button variant="ghost" size="icon" onClick={toggleTheme} className="mr-2">
+                {resolvedTheme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+                <span className="sr-only">Toggle theme</span>
+              </Button>
+            )}
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="Toggle menu"
+            >
+              {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </Button>
+          </div>
+        </div>
       </div>
-    </section>
+
+      {/* Mobile Navigation */}
+      {isMobileMenuOpen && (
+        <motion.div
+          initial={{ opacity: 0, height: 0 }}
+          animate={{ opacity: 1, height: "auto" }}
+          exit={{ opacity: 0, height: 0 }}
+          transition={{ duration: 0.3 }}
+          className="md:hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800"
+        >
+          <div className="container mx-auto px-4 py-4 space-y-4">
+            <a
+              href="#features"
+              onClick={(e) => handleNavClick(e, "features")}
+              className="block text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              Features
+            </a>
+            <a
+              href="#demo"
+              onClick={(e) => handleNavClick(e, "demo")}
+              className="block text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              Demo
+            </a>
+            <a
+              href="#about"
+              onClick={(e) => handleNavClick(e, "about")}
+              className="block text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              About
+            </a>
+            <a
+              href="#contact"
+              onClick={(e) => handleNavClick(e, "contact")}
+              className="block text-gray-700 hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary"
+            >
+              Contact
+            </a>
+            <Button asChild className="w-full">
+              <Link href="https://chat.sorvx.com">Try Sorvx AI</Link>
+            </Button>
+          </div>
+        </motion.div>
+      )}
+    </motion.header>
   )
 }
