@@ -15,18 +15,11 @@ export default function Footer() {
             Revolutionizing Nepal with cutting-edge AI technology.
           </p>
           <div className="flex space-x-6 mb-6">
-            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
+            <Link href="https://github.com/sorvx/" className="text-gray-400 hover:text-white transition-colors">
               <Github className="h-6 w-6" />
               <span className="sr-only">GitHub</span>
             </Link>
-            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-              <Twitter className="h-6 w-6" />
-              <span className="sr-only">Twitter</span>
-            </Link>
-            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-              <Linkedin className="h-6 w-6" />
-              <span className="sr-only">LinkedIn</span>
-            </Link>
+            
           </div>
         </div>
 
