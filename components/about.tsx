@@ -21,7 +21,7 @@ export default function About() {
               transition={{ duration: 0.5 }}
               className="text-3xl md:text-4xl font-bold mb-4 dark:text-white"
             >
-              About Sorvx
+              About Sorvx 🔥
             </motion.h2>
             <motion.p
               initial={{ opacity: 0 }}
@@ -46,7 +46,7 @@ export default function About() {
                     <div className="h-24 w-24 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 mx-auto mb-4 flex items-center justify-center">
                       <img src="https://iili.io/3AhZvVe.jpg" alt="Founder Avatar" className="h-full w-full rounded-full" />
                     </div>
-                    <h3 className="text-xl font-bold mb-2 dark:text-white">Sagar Bhusal</h3>
+                    <h3 className="text-xl font-bold mb-2 dark:text-white">Sagar Bhusal </h3>
                     <p className="text-gray-600 dark:text-gray-300 mb-4">Founder & CEO</p>
                     <Button asChild variant="outline" size="sm">
                       <Link
