@@ -21,7 +21,7 @@ export default function About() {
               transition={{ duration: 0.5 }}
               className="text-3xl md:text-4xl font-bold mb-4 dark:text-white"
             >
-              About Sorvx 🔥
+              About Sorvx 
             </motion.h2>
             <motion.p
               initial={{ opacity: 0 }}
