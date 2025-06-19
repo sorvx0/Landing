@@ -7,7 +7,7 @@ const botResponses = [
   "I can help you analyze that data. Would you like me to generate a visualization?",
   "Based on your requirements, I recommend the following approach to solve this problem.",
   "I've processed your document and extracted the key insights. Here's a summary.",
-  "I can translate that content into 20+ languages with high accuracy.",
+  "I can translate that content into 30+ languages with high accuracy.",
   "Let me search for the most relevant information about that topic.",
 ]
 
