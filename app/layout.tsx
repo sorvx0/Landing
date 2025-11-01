@@ -1,6 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
+import Script from "next/script"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 
@@ -13,7 +14,10 @@ export const metadata: Metadata = {
   icons: {
     icon: "/images/logo.png",
   },
-    generator: 'sagarb.com'
+  generator: 'sagarb.com',
+  other: {
+    'google-adsense-account': 'ca-pub-3144437923592184',
+  },
 }
 
 export default function RootLayout({
@@ -23,7 +27,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head />
+      <head>
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3144437923592184"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+      </head>
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange={false}>
           {children}
@@ -32,7 +43,3 @@ export default function RootLayout({
     </html>
   )
 }
-
-
-
-import './globals.css'
