@@ -79,7 +79,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 md:h-20">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <Image src="https://sorx.cc/logo" alt="Sorvx AI Logo" width={40} height={40} className="mr-2" />
+              <Image src="https://sorx.cc/logo" alt="Sorvx AI Logo" width={40} height={40} className="mr-1" />
               <span className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Sorvx</span>
             </Link>
           </div>
